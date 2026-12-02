@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# build output (never commit)
+build/
+coverage/
+
+# logs / local runs
+*.log
+npm-debug.log*
+
+# secrets
+.env
+.env.*
+
+# misc
+*.tgz
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
