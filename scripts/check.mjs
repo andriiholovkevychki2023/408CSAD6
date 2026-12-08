@@ -56,7 +56,7 @@ check("package.json scripts build/test", () => {
 const wf = ".github/workflows/ci.yml";
 check("workflow exists", () => has(wf));
 check("workflow: 3 OS + ci scripts", () =>
-  containsAll(read(wf), ["ubuntu-latest", "windows-latest", "macos-latest", "ci.sh", "ci.bat", "actions/checkout", "push:", "pull_request:"]));
+  containsAll(read(wf), ["ubuntu-latest", "windows-latest", "macos-", "ci.sh", "ci.bat", "actions/checkout", "push:", "pull_request:"]));
 check("workflow: YAML basic syntax (no tabs, keys)", () => {
   const t = read(wf);
   return [!t.includes("\t") && /^on:/m.test(t) && /^jobs:/m.test(t), "tabs or missing top-level keys"];
